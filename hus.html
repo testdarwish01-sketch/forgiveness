@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Beautiful Wife ❤️</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+
+            .container {
+                width: 100%;
+                border-radius: 10px;
+            }
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.05);
+            }
+        }
+
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.95;
+        }
+
+        .tabs {
+            display: flex;
+            background: #f8f9fa;
+            border-bottom: 2px solid #e9ecef;
+            flex-wrap: wrap;
+            /* Allow wrapping on small screens */
+        }
+
+        .tab {
+            flex: 1;
+            padding: 20px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-weight: 600;
+            color: #6c757d;
+            border-bottom: 3px solid transparent;
+        }
+
+        .tab:hover {
+            background: #e9ecef;
+        }
+
+        .tab.active {
+            color: #f5576c;
+            border-bottom-color: #f5576c;
+            background: white;
+        }
+
+        .tab-content {
+            display: none;
+            padding: 40px;
+            min-height: 450px;
+        }
+
+        .tab-content.active {
+            display: block;
+            animation: fadeIn 0.5s;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Tab 1: Forgiveness */
+        .forgiveness-content {
+            text-align: center;
+        }
+
+        .forgiveness-content h2 {
+            color: #333;
+            margin-bottom: 30px;
+            font-size: 2em;
+        }
+
+        .forgiveness-content .message {
+            font-size: 1.2em;
+            color: #666;
+            margin-bottom: 40px;
+            line-height: 1.6;
+        }
+
+        .button-container {
+            position: relative;
+            height: 200px;
+            margin-top: 30px;
+        }
+
+        .btn {
+            padding: 15px 40px;
+            font-size: 1.2em;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-weight: bold;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .btn-yes {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            margin-right: 20px;
+        }
+
+        .btn-yes:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+        }
+
+        .btn-no {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            position: absolute;
+            transition: all 0.3s ease;
+        }
+
+        .success-message {
+            display: none;
+            margin-top: 30px;
+            padding: 30px;
+            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+            border-radius: 15px;
+            animation: celebrate 0.5s;
+        }
+
+        @keyframes celebrate {
+            0% {
+                transform: scale(0);
+            }
+
+            50% {
+                transform: scale(1.1);
+            }
+
+            100% {
+                transform: scale(1);
+            }
+        }
+
+        .success-message h3 {
+            color: #f5576c;
+            font-size: 2em;
+            margin-bottom: 15px;
+        }
+
+        .success-message p {
+            color: #666;
+            font-size: 1.2em;
+        }
+
+        .hearts {
+            font-size: 3em;
+            margin: 20px 0;
+            animation: float 2s infinite;
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        /* Tab 2: Love Letter */
+        .letter-content {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .letter-content h2 {
+            color: #f5576c;
+            margin-bottom: 30px;
+            text-align: center;
+            font-size: 2em;
+        }
+
+        .letter-text {
+            background: linear-gradient(135deg, #fff5f7 0%, #ffe8f0 100%);
+            padding: 30px;
+            border-radius: 15px;
+            border-left: 5px solid #f5576c;
+            line-height: 2;
+            color: #555;
+            font-size: 1.1em;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .letter-text p {
+            margin-bottom: 20px;
+        }
+
+        .signature {
+            text-align: right;
+            font-style: italic;
+            color: #f5576c;
+            margin-top: 30px;
+            font-size: 1.3em;
+        }
+
+        /* Tab 3: Reasons */
+        .reasons-content h2 {
+            color: #f5576c;
+            margin-bottom: 40px;
+            text-align: center;
+            font-size: 2em;
+        }
+
+        .reasons-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .reason-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 30px;
+            border-radius: 15px;
+            color: white;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s;
+            animation: slideIn 0.5s ease-out backwards;
+        }
+
+        .reason-card:nth-child(1) {
+            animation-delay: 0.1s;
+        }
+
+        .reason-card:nth-child(2) {
+            animation-delay: 0.2s;
+        }
+
+        .reason-card:nth-child(3) {
+            animation-delay: 0.3s;
+        }
+
+        .reason-card:nth-child(4) {
+            animation-delay: 0.4s;
+        }
+
+        .reason-card:nth-child(5) {
+            animation-delay: 0.5s;
+        }
+
+        .reason-card:nth-child(6) {
+            animation-delay: 0.6s;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .reason-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .reason-number {
+            font-size: 2.5em;
+            font-weight: bold;
+            margin-bottom: 10px;
+            opacity: 0.8;
+        }
+
+        .reason-text {
+            font-size: 1.1em;
+            line-height: 1.6;
+        }
+
+        .footer-note {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+            border-radius: 10px;
+            color: #666;
+            font-size: 1.1em;
+        }
+
+        /* Responsive */
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header {
+                padding: 20px;
+            }
+
+            .header h1 {
+                font-size: 1.8em;
+            }
+
+            .tab {
+                padding: 15px 5px;
+                font-size: 0.9em;
+                flex: 1 1 auto;
+                /* Allow shrinking/growing */
+            }
+
+            .tab-content {
+                padding: 20px;
+                min-height: 350px;
+                /* Reduced min-height for mobile */
+            }
+
+            .btn {
+                padding: 12px 30px;
+                font-size: 1em;
+                width: 100%;
+                /* Full width buttons on mobile */
+                margin: 10px 0;
+            }
+
+            .btn-yes {
+                margin-right: 0;
+                /* Remove right margin since it's full width */
+            }
+
+            .reasons-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .button-container {
+                display: flex;
+                flex-direction: column;
+                height: auto;
+                min-height: 200px;
+                /* Give room for the moving button */
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>❤️ For My Beautiful Wife ❤️</h1>
+            <p>You mean the world to me</p>
+        </div>
+
+        <div class="tabs">
+            <div class="tab active" onclick="openTab(event, 'forgiveness')">💝 Will You Forgive Me?</div>
+            <div class="tab" onclick="openTab(event, 'letter')">💌 A Letter for You</div>
+            <div class="tab" onclick="openTab(event, 'reasons')">✨ Why You're Amazing</div>
+        </div>
+
+        <!-- Tab 1: Forgiveness -->
+        <div id="forgiveness" class="tab-content active">
+            <div class="forgiveness-content">
+                <h2>I'm So Sorry, My Love</h2>
+                <div class="message">
+                    <p>I know I messed up, and I can't stop thinking about it.</p>
+                    <p>You mean everything to me, and I promise to do better.</p>
+                    <p><strong>Will you forgive me?</strong></p>
+                </div>
+
+                <div class="button-container">
+                    <button class="btn btn-yes" onclick="showSuccess()">Yes! ❤️</button>
+                    <button class="btn btn-no" id="noBtn" onmouseover="moveButton()" ontouchstart="moveButton()"
+                        onclick="moveButton()">No 😢</button>
+                </div>
+
+                <div class="success-message" id="successMessage">
+                    <div class="hearts">💕 💖 💕</div>
+                    <h3>Thank You So Much!</h3>
+                    <p>You've just made me the happiest person in the world! I love you more than words can express. I
+                        promise to cherish you and make you smile every single day! ❤️</p>
+                    <div class="hearts">💝 💗 💝</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tab 2: Love Letter -->
+        <div id="letter" class="tab-content">
+            <div class="letter-content">
+                <h2>A Letter From My Heart</h2>
+                <div class="letter-text">
+                    <p>Your eyes are the only map I need, because in them, I’ve found my home and my greatest adventure.
+                    </p>
+
+                    <!-- <p>Every little fight is just a pause in our forever; I’d rather struggle with you than be happy
+                        with anyone else.</p> -->
+
+                    <p>You have this dangerous, beautiful way of making my heart race and my world stop all at the very
+                        same time.</p>
+
+                    <p>Forgive me, not because I’m perfect, but because loving you is the one thing I’ve ever gotten
+                        perfectly right.</p>
+
+                    <div class="signature">Forever yours,<br>Your Husband ❤️</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tab 3: Reasons -->
+        <div id="reasons" class="tab-content">
+            <div class="reasons-content">
+                <h2>100+ Reasons Why You're Amazing</h2>
+                <p style="text-align: center; color: #666; margin-bottom: 30px; font-size: 1.1em;">
+                    Here are just a few (I'd need a whole book for all of them!)
+                </p>
+
+                <div class="reasons-grid">
+                    <div class="reason-card">
+                        <div class="reason-number">1.</div>
+                        <div class="reason-text">Your smile can light up an entire room and instantly makes my day
+                            better, no matter what's going on.</div>
+                    </div>
+
+                    <div class="reason-card">
+                        <div class="reason-number">2.</div>
+                        <div class="reason-text">You have the kindest heart I've ever known. The way you care for others
+                            inspires me every day.</div>
+                    </div>
+
+                    <div class="reason-card">
+                        <div class="reason-number">3.</div>
+                        <div class="reason-text">You're incredibly smart and always know how to handle any situation
+                            with grace and wisdom.</div>
+                    </div>
+
+                    <div class="reason-card">
+                        <div class="reason-number">4.</div>
+                        <div class="reason-text">You make me laugh even when I'm having the worst day. Your sense of
+                            humor is one of my favorite things about you.</div>
+                    </div>
+
+                    <div class="reason-card">
+                        <div class="reason-number">5.</div>
+                        <div class="reason-text">You're beautiful, inside and out. Your beauty isn't just what I see,
+                            it's who you are as a person.</div>
+                    </div>
+
+                    <div class="reason-card">
+                        <div class="reason-number">6.</div>
+                        <div class="reason-text">You believe in me even when I don't believe in myself. Your support
+                            means everything to me.</div>
+                    </div>
+                </div>
+
+                <div class="more-reasons-container" style="text-align: center; margin-top: 30px;">
+                    <button class="btn btn-yes" onclick="showMoreReasons()" id="moreReasonsBtn">Show More ❤️</button>
+                </div>
+
+                <div class="footer-note" id="moreReasonsText" style="display: none;">
+                    <strong>And there are 94+ more reasons...</strong><br>
+                    But most importantly: You're YOU, and that's more than enough. ❤️
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Tab switching functionality
+        function openTab(evt, tabName) {
+            var i, tabcontent, tabs;
+
+            tabcontent = document.getElementsByClassName("tab-content");
+            for (i = 0; i < tabcontent.length; i++) {
+                tabcontent[i].classList.remove("active");
+            }
+
+            tabs = document.getElementsByClassName("tab");
+            for (i = 0; i < tabs.length; i++) {
+                tabs[i].classList.remove("active");
+            }
+
+            document.getElementById(tabName).classList.add("active");
+            evt.currentTarget.classList.add("active");
+        }
+
+        // Moving "No" button functionality
+        function moveButton(e) {
+            if (e) e.preventDefault(); // Prevent default touch/click behavior
+            const noBtn = document.getElementById('noBtn');
+            const container = document.querySelector('.button-container');
+            const tabs = document.querySelector('.tabs');
+
+            // Get dimensions
+            const btnRect = noBtn.getBoundingClientRect();
+            const tabsRect = tabs.getBoundingClientRect();
+
+            let randomX, randomY;
+
+            // Check if mobile (screen width < 768px)
+            if (window.innerWidth <= 768) {
+                // Mobile: Move freely around screen but avoid tabs
+                noBtn.style.position = 'fixed';
+                noBtn.style.zIndex = '1000'; // Ensure it's on top
+
+                // Safe area starts below tabs
+                const safeTop = tabsRect.bottom + 10;
+                const safeBottom = window.innerHeight - btnRect.height - 10;
+                const safeLeft = 10;
+                const safeRight = window.innerWidth - btnRect.width - 10;
+
+                randomX = safeLeft + Math.random() * (safeRight - safeLeft);
+                randomY = safeTop + Math.random() * (safeBottom - safeTop);
+
+            } else {
+                // Desktop: Stay within container
+                const containerRect = container.getBoundingClientRect();
+                const maxX = containerRect.width - btnRect.width;
+                const maxY = containerRect.height - btnRect.height;
+
+                noBtn.style.position = 'absolute';
+                noBtn.style.zIndex = '1';
+                randomX = Math.random() * maxX;
+                randomY = Math.random() * maxY;
+            }
+
+            noBtn.style.left = randomX + 'px';
+            noBtn.style.top = randomY + 'px';
+
+            // Change button text randomly
+            const texts = [
+                'No 😢',
+                'Really? 🥺',
+                'Ponna 🥺',
+                'Ente Chakkarayalle 🥺',
+                'Please? 💔',
+                'Think Again! 😭',
+                'ente Mwuthalle 😭',
+                'Are You Sure? 😥',
+                'Come On! 🙏',
+                'Ente Muthmaniyalle 😭',
+                'Pretty Please? 💝',
+                'I Love You! ❤️',
+                'Ente Thakkuduuu... 😭'
+            ];
+            noBtn.textContent = texts[Math.floor(Math.random() * texts.length)];
+        }
+
+        // Show more reasons functionality
+        function showMoreReasons() {
+            document.getElementById('moreReasonsBtn').style.display = 'none';
+            const note = document.getElementById('moreReasonsText');
+            note.style.display = 'block';
+            note.classList.add('slideIn'); // Use the existing slideIn animation or similar
+        }
+
+        // Success message
+        function showSuccess() {
+            document.querySelector('.button-container').style.display = 'none';
+            document.querySelector('.message').style.display = 'none';
+            document.getElementById('successMessage').style.display = 'block';
+
+            // Create falling hearts animation
+            createFallingHearts();
+        }
+
+        // Falling hearts effect
+        function createFallingHearts() {
+            const hearts = ['❤️', '💕', '💖', '💗', '💝', '💘'];
+            const container = document.querySelector('.forgiveness-content');
+
+            for (let i = 0; i < 20; i++) {
+                setTimeout(() => {
+                    const heart = document.createElement('div');
+                    heart.textContent = hearts[Math.floor(Math.random() * hearts.length)];
+                    heart.style.position = 'fixed';
+                    heart.style.left = Math.random() * window.innerWidth + 'px';
+                    heart.style.top = '-50px';
+                    heart.style.fontSize = (Math.random() * 30 + 20) + 'px';
+                    heart.style.opacity = '0.8';
+                    heart.style.pointerEvents = 'none';
+                    heart.style.zIndex = '9999';
+                    heart.style.transition = 'all 3s linear';
+
+                    document.body.appendChild(heart);
+
+                    setTimeout(() => {
+                        heart.style.top = window.innerHeight + 'px';
+                        heart.style.opacity = '0';
+                    }, 100);
+
+                    setTimeout(() => {
+                        heart.remove();
+                    }, 3100);
+                }, i * 200);
+            }
+        }
+
+        // Initialize "No" button position
+        window.onload = function () {
+            const noBtn = document.getElementById('noBtn');
+            noBtn.style.left = '200px';
+            noBtn.style.top = '50px';
+        };
+    </script>
+</body>
+
+</html>
